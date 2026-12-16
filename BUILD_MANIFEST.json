@@ -1,0 +1,11 @@
+{
+  "node": "c25-agent-automation",
+  "repo": "FacePrintPay/c25-agent-automation",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/c25-agent-automation_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 21,
+  "ts": "2026-12-16T12:58:17Z"
+}
